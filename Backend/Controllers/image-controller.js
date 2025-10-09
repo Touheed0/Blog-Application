@@ -1,9 +1,9 @@
 import mongoose from "mongoose";
 
-const url = "http://localhost:5000";
+const url = process.env.BASE_URL || "http://localhost:5000";
 
 let gridfsBucket;
-const conn = mongoose.connection; 
+const conn = mongoose.connection;
 
 conn.once("open", () => {
     gridfsBucket = new mongoose.mongo.GridFSBucket(conn.db, {
