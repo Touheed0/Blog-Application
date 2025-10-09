@@ -1,7 +1,7 @@
 import axios from "axios";
 import { getAccessToken } from "../utils/common-utils";
 
-const url = "http://localhost:5000";
+const url = "https://blog-application-backend-1odq.onrender.com";
 
 export const userSignup = async (data) => {
     try {
