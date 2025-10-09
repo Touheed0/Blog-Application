@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const url = process.env.BASE_URL || "http://localhost:5000";
+const url = "https://blog-application-backend-7acs.onrender.com";
 
 let gridfsBucket;
 const conn = mongoose.connection;
