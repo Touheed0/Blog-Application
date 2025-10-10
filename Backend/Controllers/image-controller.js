@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const url = "https://blog-application-backend-7acs.onrender.com";
+const url = "https://blog-application-backend-qzvu.onrender.com";
 
 let gridfsBucket;
 const conn = mongoose.connection;
